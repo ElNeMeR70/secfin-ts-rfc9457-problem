@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-rfc9457-problem",
+  "version": "1.0.0",
+  "description": "Standardized RFC 9457 `application/problem+json` HTTP error response serializer.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
